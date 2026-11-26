@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+/* Dark mode is a class on <html> (set by lib/theme.js from the light / dark / system choice). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens. Every colour in the app comes from here or Tailwind's own palette
+   (emerald / amber / red / blue / violet / teal / orange / gray for status tones).
+   Neutrals (canvas, surface, line, ink) and brand switch to the dark values below under html.dark,
+   so components written with these tokens get dark mode for free. Status palettes use explicit dark: variants (lib/tones.js).
+   To change the brand colour, edit the brand scale here, or call themeCSS() from lib/theme.js for a generated scale. */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F5F6F8;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F9FAFB;
+  --color-surface-3: #F2F4F7;
+  --color-line: #E5E7EB;
+  --color-line-strong: #D0D5DD;
+
+  --color-ink: #101828;
+  --color-ink-2: #344054;
+  --color-ink-3: #667085;
+  --color-ink-4: #98A2B3;
+
+  --color-brand-50: #ECFAF5;
+  --color-brand-100: #D1F2E6;
+  --color-brand-200: #A6E7D2;
+  --color-brand-300: #3DDCAB;
+  --color-brand-400: #14C08F;
+  --color-brand-500: #10A37F;
+  --color-brand-600: #0B8A6A;
+  --color-brand-700: #08705A;
+  --color-brand-800: #065645;
+  --color-brand-900: #053F33;
+  /* Text and icons drawn on a solid brand-500 surface (primary buttons, selected days). */
+  --color-on-brand: #FFFFFF;
+
+  --color-nav: #0B1A28;
+  --color-nav-2: #102539;
+  --color-nav-text: #A7B4C2;
+  --color-nav-strong: #F2F5F8;
+  --color-nav-muted: #5E7184;
+
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, .05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, .08), 0 1px 2px rgba(16, 24, 40, .04);
+  --shadow-md: 0 4px 8px -2px rgba(16, 24, 40, .08), 0 2px 4px -2px rgba(16, 24, 40, .04);
+  --shadow-lg: 0 12px 24px -6px rgba(16, 24, 40, .14), 0 4px 8px -4px rgba(16, 24, 40, .06);
+  --shadow-xl: 0 24px 48px -12px rgba(16, 24, 40, .22);
+
+  --radius-card: 12px;
+  --text-2xs: 11px;
+  --text-2xs--line-height: 16px;
+}
+
+/* Display settings (see lib/display.js): --z is the UI zoom applied to <html>; --vh is a viewport height that stays correct when zoomed. */
+/* --proto-h is the height of anything fixed above the app; kit components offset sticky content by it. Nothing sits there, so it is 0. */
+:root { --z: 1; --vh: calc(100vh / var(--z)); --proto-h: 0px; --focus: color-mix(in oklab, var(--color-brand-500) 22%, transparent); }
+
+/* Dark theme: the same tokens, re-pointed. Brand tints are mixed from brand-500 so a custom brand colour (lib/theme.js) follows automatically. */
+:root.dark {
+  color-scheme: dark;
+  --color-canvas: #0B0F16;
+  --color-surface: #121821;
+  --color-surface-2: #161D27;
+  --color-surface-3: #1E2632;
+  --color-line: #263041;
+  --color-line-strong: #364256;
+
+  --color-ink: #F2F4F7;
+  --color-ink-2: #CDD5DF;
+  --color-ink-3: #98A2B3;
+  --color-ink-4: #6B7688;
+
+  --color-brand-50: color-mix(in oklab, var(--color-brand-500) 14%, var(--color-surface));
+  --color-brand-100: color-mix(in oklab, var(--color-brand-500) 24%, var(--color-surface));
+  --color-brand-200: color-mix(in oklab, var(--color-brand-500) 38%, var(--color-surface));
+  --color-brand-300: color-mix(in oklab, var(--color-brand-500) 70%, white);
+  --color-brand-400: color-mix(in oklab, var(--color-brand-500) 85%, white);
+  --color-brand-600: color-mix(in oklab, var(--color-brand-500) 80%, white);
+  --color-brand-700: color-mix(in oklab, var(--color-brand-500) 58%, white);
+  --color-brand-800: color-mix(in oklab, var(--color-brand-500) 45%, white);
+  --color-brand-900: color-mix(in oklab, var(--color-brand-500) 30%, white);
+
+  --color-nav: #070A10;
+  --color-nav-2: #0E141D;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, .45), 0 1px 2px rgba(0, 0, 0, .3);
+  --shadow-md: 0 4px 8px -2px rgba(0, 0, 0, .5), 0 2px 4px -2px rgba(0, 0, 0, .3);
+  --shadow-lg: 0 12px 24px -6px rgba(0, 0, 0, .6), 0 4px 8px -4px rgba(0, 0, 0, .4);
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, .7);
+  --focus: color-mix(in oklab, var(--color-brand-500) 35%, transparent);
+}
+
+@layer base {
+  html { font-feature-settings: "cv11", "ss01"; }
+  body { font-size: 14px; line-height: 20px; }
+  /* Everything clickable shows the hand cursor; disabled controls show not-allowed. */
+  button, [role="button"], [role="checkbox"], [role="radio"], [role="switch"], [role="tab"], [role="menuitem"], [role="option"], summary, select, label:has(> input:not([disabled])) { cursor: pointer; }
+  button:disabled, [aria-disabled="true"], select:disabled { cursor: not-allowed; }
+  ::selection { background: var(--color-brand-100); }
+  /* The charts carry their numbers in a visually hidden table for screen readers. A table ignores sr-only's 1px width and
+     keeps its natural one, which widened phone pages. Fixed layout with clipped cells makes it really 1px and still a table. */
+  table.sr-only { table-layout: fixed; }
+  table.sr-only :is(caption, th, td) { overflow: hidden; padding: 0; white-space: nowrap; }
+}
+
+/* A handful of shared utilities that would be noisy to repeat everywhere. */
+@utility num { font-variant-numeric: tabular-nums; }
+@utility eyebrow { font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ink-3); }
+@utility focus-ring { outline: none; box-shadow: 0 0 0 4px var(--focus); }
+@utility scrollbar-thin { scrollbar-width: thin; }
+
+/* Paper (print previews) */
+@utility paper { background: #fff; max-width: 860px; margin: 0 auto; box-shadow: var(--shadow-lg); border-radius: 4px; padding: 56px 64px; border: 1px solid var(--color-line); }

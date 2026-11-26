@@ -1,0 +1,3595 @@
+{
+ "retailers": [
+  {
+   "retailer_name": "Coles",
+   "legal_name": "Coles Supermarkets Australia Pty Ltd",
+   "abn": "45004189708",
+   "website": "coles.com.au",
+   "merchant": "Coles"
+  }
+ ],
+ "product_categories": [
+  {
+   "key": "fruit",
+   "group_name": "Food & groceries",
+   "category_name": "Fruit & vegetables",
+   "subcategory_name": "Fruit",
+   "is_essential": true,
+   "sort_order": 10
+  },
+  {
+   "key": "veg",
+   "group_name": "Food & groceries",
+   "category_name": "Fruit & vegetables",
+   "subcategory_name": "Vegetables",
+   "is_essential": true,
+   "sort_order": 20
+  },
+  {
+   "key": "salad",
+   "group_name": "Food & groceries",
+   "category_name": "Fruit & vegetables",
+   "subcategory_name": "Salad & herbs",
+   "is_essential": true,
+   "sort_order": 30
+  },
+  {
+   "key": "chicken",
+   "group_name": "Food & groceries",
+   "category_name": "Meat & seafood",
+   "subcategory_name": "Chicken",
+   "is_essential": true,
+   "sort_order": 40
+  },
+  {
+   "key": "beeflamb",
+   "group_name": "Food & groceries",
+   "category_name": "Meat & seafood",
+   "subcategory_name": "Beef & lamb",
+   "is_essential": true,
+   "sort_order": 50
+  },
+  {
+   "key": "pork",
+   "group_name": "Food & groceries",
+   "category_name": "Meat & seafood",
+   "subcategory_name": "Pork & sausages",
+   "is_essential": true,
+   "sort_order": 60
+  },
+  {
+   "key": "seafood",
+   "group_name": "Food & groceries",
+   "category_name": "Meat & seafood",
+   "subcategory_name": "Fish & seafood",
+   "is_essential": true,
+   "sort_order": 70
+  },
+  {
+   "key": "deli",
+   "group_name": "Food & groceries",
+   "category_name": "Deli & ready meals",
+   "subcategory_name": "Deli meats",
+   "is_essential": true,
+   "sort_order": 80
+  },
+  {
+   "key": "ready",
+   "group_name": "Food & groceries",
+   "category_name": "Deli & ready meals",
+   "subcategory_name": "Ready meals",
+   "is_essential": true,
+   "sort_order": 90
+  },
+  {
+   "key": "milk",
+   "group_name": "Food & groceries",
+   "category_name": "Dairy, eggs & fridge",
+   "subcategory_name": "Milk",
+   "is_essential": true,
+   "sort_order": 100
+  },
+  {
+   "key": "cheese",
+   "group_name": "Food & groceries",
+   "category_name": "Dairy, eggs & fridge",
+   "subcategory_name": "Cheese",
+   "is_essential": true,
+   "sort_order": 110
+  },
+  {
+   "key": "yoghurt",
+   "group_name": "Food & groceries",
+   "category_name": "Dairy, eggs & fridge",
+   "subcategory_name": "Yoghurt",
+   "is_essential": true,
+   "sort_order": 120
+  },
+  {
+   "key": "eggs",
+   "group_name": "Food & groceries",
+   "category_name": "Dairy, eggs & fridge",
+   "subcategory_name": "Eggs",
+   "is_essential": true,
+   "sort_order": 130
+  },
+  {
+   "key": "bread",
+   "group_name": "Food & groceries",
+   "category_name": "Bakery",
+   "subcategory_name": "Bread",
+   "is_essential": true,
+   "sort_order": 140
+  },
+  {
+   "key": "wraps",
+   "group_name": "Food & groceries",
+   "category_name": "Bakery",
+   "subcategory_name": "Wraps & rolls",
+   "is_essential": true,
+   "sort_order": 150
+  },
+  {
+   "key": "sweetbakery",
+   "group_name": "Food & groceries",
+   "category_name": "Bakery",
+   "subcategory_name": "Cakes & sweet bakery",
+   "is_essential": false,
+   "sort_order": 160
+  },
+  {
+   "key": "grains",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Rice, grains & pulses",
+   "is_essential": true,
+   "sort_order": 170
+  },
+  {
+   "key": "pasta",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Pasta & noodles",
+   "is_essential": true,
+   "sort_order": 180
+  },
+  {
+   "key": "sauces",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Sauces & condiments",
+   "is_essential": true,
+   "sort_order": 190
+  },
+  {
+   "key": "spices",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Herbs, spices & oils",
+   "is_essential": true,
+   "sort_order": 200
+  },
+  {
+   "key": "baking",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Baking",
+   "is_essential": true,
+   "sort_order": 210
+  },
+  {
+   "key": "canned",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Canned food",
+   "is_essential": true,
+   "sort_order": 220
+  },
+  {
+   "key": "breakfast",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Breakfast & spreads",
+   "is_essential": true,
+   "sort_order": 230
+  },
+  {
+   "key": "soup",
+   "group_name": "Food & groceries",
+   "category_name": "Pantry",
+   "subcategory_name": "Soups & stock",
+   "is_essential": true,
+   "sort_order": 240
+  },
+  {
+   "key": "chips",
+   "group_name": "Food & groceries",
+   "category_name": "Snacks & sweets",
+   "subcategory_name": "Chips & crackers",
+   "is_essential": false,
+   "sort_order": 250
+  },
+  {
+   "key": "biscuits",
+   "group_name": "Food & groceries",
+   "category_name": "Snacks & sweets",
+   "subcategory_name": "Biscuits",
+   "is_essential": false,
+   "sort_order": 260
+  },
+  {
+   "key": "choc",
+   "group_name": "Food & groceries",
+   "category_name": "Snacks & sweets",
+   "subcategory_name": "Chocolate & lollies",
+   "is_essential": false,
+   "sort_order": 270
+  },
+  {
+   "key": "nuts",
+   "group_name": "Food & groceries",
+   "category_name": "Snacks & sweets",
+   "subcategory_name": "Nuts & party mix",
+   "is_essential": false,
+   "sort_order": 280
+  },
+  {
+   "key": "frozenmeals",
+   "group_name": "Food & groceries",
+   "category_name": "Frozen",
+   "subcategory_name": "Frozen meals & meat",
+   "is_essential": true,
+   "sort_order": 290
+  },
+  {
+   "key": "frozenveg",
+   "group_name": "Food & groceries",
+   "category_name": "Frozen",
+   "subcategory_name": "Frozen vegetables & chips",
+   "is_essential": true,
+   "sort_order": 300
+  },
+  {
+   "key": "icecream",
+   "group_name": "Food & groceries",
+   "category_name": "Frozen",
+   "subcategory_name": "Ice cream",
+   "is_essential": false,
+   "sort_order": 310
+  },
+  {
+   "key": "coffee",
+   "group_name": "Food & groceries",
+   "category_name": "Drinks",
+   "subcategory_name": "Coffee & tea",
+   "is_essential": true,
+   "sort_order": 320
+  },
+  {
+   "key": "juice",
+   "group_name": "Food & groceries",
+   "category_name": "Drinks",
+   "subcategory_name": "Juice & soft drinks",
+   "is_essential": false,
+   "sort_order": 330
+  },
+  {
+   "key": "healthdrinks",
+   "group_name": "Food & groceries",
+   "category_name": "Drinks",
+   "subcategory_name": "Health drinks",
+   "is_essential": true,
+   "sort_order": 340
+  },
+  {
+   "key": "laundry",
+   "group_name": "Household",
+   "category_name": "Cleaning & laundry",
+   "subcategory_name": "Laundry",
+   "is_essential": true,
+   "sort_order": 350
+  },
+  {
+   "key": "cleaning",
+   "group_name": "Household",
+   "category_name": "Cleaning & laundry",
+   "subcategory_name": "Cleaning products",
+   "is_essential": true,
+   "sort_order": 360
+  },
+  {
+   "key": "cleantools",
+   "group_name": "Household",
+   "category_name": "Cleaning & laundry",
+   "subcategory_name": "Cleaning tools",
+   "is_essential": true,
+   "sort_order": 370
+  },
+  {
+   "key": "toiletpaper",
+   "group_name": "Household",
+   "category_name": "Paper & wraps",
+   "subcategory_name": "Toilet paper & tissues",
+   "is_essential": true,
+   "sort_order": 380
+  },
+  {
+   "key": "paperwraps",
+   "group_name": "Household",
+   "category_name": "Paper & wraps",
+   "subcategory_name": "Paper towel, wraps & bags",
+   "is_essential": true,
+   "sort_order": 390
+  },
+  {
+   "key": "kitchenware",
+   "group_name": "Household",
+   "category_name": "Kitchen & home",
+   "subcategory_name": "Kitchenware & storage",
+   "is_essential": false,
+   "sort_order": 400
+  },
+  {
+   "key": "party",
+   "group_name": "Household",
+   "category_name": "Kitchen & home",
+   "subcategory_name": "Party supplies",
+   "is_essential": false,
+   "sort_order": 410
+  },
+  {
+   "key": "bags",
+   "group_name": "Household",
+   "category_name": "Kitchen & home",
+   "subcategory_name": "Shopping bags",
+   "is_essential": false,
+   "sort_order": 420
+  },
+  {
+   "key": "stationery",
+   "group_name": "Household",
+   "category_name": "Kitchen & home",
+   "subcategory_name": "Stationery",
+   "is_essential": false,
+   "sort_order": 430
+  },
+  {
+   "key": "hair",
+   "group_name": "Personal care",
+   "category_name": "Toiletries",
+   "subcategory_name": "Hair care",
+   "is_essential": true,
+   "sort_order": 440
+  },
+  {
+   "key": "oral",
+   "group_name": "Personal care",
+   "category_name": "Toiletries",
+   "subcategory_name": "Oral care",
+   "is_essential": true,
+   "sort_order": 450
+  },
+  {
+   "key": "body",
+   "group_name": "Personal care",
+   "category_name": "Toiletries",
+   "subcategory_name": "Body & sun care",
+   "is_essential": true,
+   "sort_order": 460
+  },
+  {
+   "key": "vitamins",
+   "group_name": "Personal care",
+   "category_name": "Health",
+   "subcategory_name": "Vitamins & supplements",
+   "is_essential": true,
+   "sort_order": 470
+  },
+  {
+   "key": "socks",
+   "group_name": "Clothing & accessories",
+   "category_name": "Clothing",
+   "subcategory_name": "Socks",
+   "is_essential": true,
+   "sort_order": 480
+  },
+  {
+   "key": "umbrella",
+   "group_name": "Clothing & accessories",
+   "category_name": "Accessories",
+   "subcategory_name": "Umbrellas & rainwear",
+   "is_essential": false,
+   "sort_order": 490
+  },
+  {
+   "key": "toys",
+   "group_name": "Kids & toys",
+   "category_name": "Toys",
+   "subcategory_name": "Toys & craft kits",
+   "is_essential": false,
+   "sort_order": 500
+  },
+  {
+   "key": "school",
+   "group_name": "Kids & toys",
+   "category_name": "School",
+   "subcategory_name": "School supplies",
+   "is_essential": true,
+   "sort_order": 510
+  },
+  {
+   "key": "other",
+   "group_name": "Other",
+   "category_name": "Other",
+   "subcategory_name": "Other",
+   "is_essential": false,
+   "sort_order": 520
+  }
+ ],
+ "products": [
+  {
+   "receipt_name": "MOCCONA MOCHA KENYA",
+   "size_text": "200GRAM",
+   "standard_name": "Instant coffee",
+   "brand": "Moccona",
+   "category": "coffee"
+  },
+  {
+   "receipt_name": "THINS POTATO CHIPS",
+   "size_text": "175GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Thins",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES DAIRY FC MILK",
+   "size_text": "3LITRE",
+   "standard_name": "Full cream milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "SMITHS GRAVY",
+   "size_text": "150GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "TIP TOP SUNBLEST BRE",
+   "size_text": "700GRAM",
+   "standard_name": "White bread",
+   "brand": "Tip Top",
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES CHEESE SLICES",
+   "size_text": "500GRAM",
+   "standard_name": "Cheese slices",
+   "brand": "Coles",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "MOCCONA HAZELNUT",
+   "size_text": "95GRAM",
+   "standard_name": "Instant coffee",
+   "brand": "Moccona",
+   "category": "coffee"
+  },
+  {
+   "receipt_name": "ARNOTTS TEEVEE SNAC",
+   "size_text": "175GRAM",
+   "standard_name": "TeeVee Snacks biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "RED ROCK DELI CHEF",
+   "size_text": "150GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Red Rock Deli",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES CHSE SLICE LT",
+   "size_text": "500GRAM",
+   "standard_name": "Light cheese slices",
+   "brand": "Coles",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "MOCCONA CLASSIC DARK",
+   "size_text": "100GRAM",
+   "standard_name": "Instant coffee",
+   "brand": "Moccona",
+   "category": "coffee"
+  },
+  {
+   "receipt_name": "CADBURY OLD GOLD BLO",
+   "size_text": "170GRAM",
+   "standard_name": "Dark chocolate block",
+   "brand": "Cadbury",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "BLUEBERRIES",
+   "size_text": "125GRAM",
+   "standard_name": "Blueberries",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "WONDER WHLMEAL BREAD",
+   "size_text": "700GRAM",
+   "standard_name": "Wholemeal bread",
+   "brand": "Wonder",
+   "category": "bread"
+  },
+  {
+   "receipt_name": "SUNBITES GRAIN SCHIV",
+   "size_text": "60GRAM",
+   "standard_name": "Grain chips",
+   "brand": "Sunbites",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "HARVEST SNAPS PEA",
+   "size_text": "30GRAM",
+   "standard_name": "Pea snacks",
+   "brand": "Harvest Snaps",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "KETTLE BEEF BRISKET",
+   "size_text": "150GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Kettle",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "OREO CREME BISCUITS",
+   "size_text": "140GRAM",
+   "standard_name": "Oreo biscuits",
+   "brand": "Oreo",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN EGGS XL",
+   "size_text": "700GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN 12 PACK",
+   "size_text": "600GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "SPREAD NUTELLA CHOC",
+   "size_text": "400GRAM",
+   "standard_name": "Chocolate spread",
+   "brand": "Nutella",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "VANISH NAPISAN CRYST",
+   "size_text": "2KG",
+   "standard_name": "Laundry stain remover",
+   "brand": "Vanish",
+   "category": "laundry"
+  },
+  {
+   "receipt_name": "Sabco Multi Fit Spon",
+   "size_text": "2PACK",
+   "standard_name": "Mop refill",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "QUILTON FACIAL TISSU",
+   "size_text": "3PACK",
+   "standard_name": "Tissues",
+   "brand": "Quilton",
+   "category": "toiletpaper"
+  },
+  {
+   "receipt_name": "TERRY TEA TOWELS",
+   "size_text": "5PACK",
+   "standard_name": "Tea towels",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "GLAD TIDY WAVE LARGE",
+   "size_text": "30PACK",
+   "standard_name": "Bin bags",
+   "brand": "Glad",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "COLES COTTON LINED R",
+   "size_text": "1PAIR",
+   "standard_name": "Rubber gloves",
+   "brand": "Coles",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "COLES SPONGE SCOURER",
+   "size_text": "3PACK",
+   "standard_name": "Sponge scourers",
+   "brand": "Coles",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "ORAL B CSENSITIVE GU",
+   "size_text": "1PACK",
+   "standard_name": "Toothbrush",
+   "brand": "Oral-B",
+   "category": "oral"
+  },
+  {
+   "receipt_name": "DETTOL ANTI-BACTERIA",
+   "size_text": "500ML",
+   "standard_name": "Antibacterial cleaner",
+   "brand": "Dettol",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "EARTHS CHOICE DISHWA",
+   "size_text": "1LITRE",
+   "standard_name": "Dishwashing liquid",
+   "brand": "Earth's Choice",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "COLES ULTRA DL PTOWE",
+   "size_text": "3PACK",
+   "standard_name": "Paper towel",
+   "brand": "Coles",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "COLD POWER LAUNDRY L",
+   "size_text": "2LITRE",
+   "standard_name": "Laundry liquid",
+   "brand": "Cold Power",
+   "category": "laundry"
+  },
+  {
+   "receipt_name": "COLES MULTI INSECT",
+   "size_text": "300GRAM",
+   "standard_name": "Insect spray",
+   "brand": "Coles",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "RED ROCK DELI POTATO",
+   "size_text": "165GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Red Rock Deli",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "PARLE BISCUIT RUSK",
+   "size_text": "200GRAM",
+   "standard_name": "Rusk biscuits",
+   "brand": "Parle",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "BREF ULTIMATE GEL",
+   "size_text": "600ML",
+   "standard_name": "Toilet cleaner gel",
+   "brand": "Bref",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "ARNOTTS PLAIN BISCUI",
+   "size_text": "250GRAM",
+   "standard_name": "Plain biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "HASS AVOCADO",
+   "size_text": "1EACH",
+   "standard_name": "Avocados",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "CLEAVERS CHICKEN NUG",
+   "size_text": "300GRAM",
+   "standard_name": "Chicken nuggets",
+   "brand": "Cleavers",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "SUNRICE RICE MEDIUM",
+   "size_text": "2KG",
+   "standard_name": "Medium grain rice",
+   "brand": "SunRice",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "LAMB LEG STEAK GREEK",
+   "size_text": "210GRAM",
+   "standard_name": "Lamb leg steaks",
+   "brand": null,
+   "category": "beeflamb"
+  },
+  {
+   "receipt_name": "SILISONCE SPATULA",
+   "size_text": "1EACH",
+   "standard_name": "Spatula",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "COLES SPAGH QUICK",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Coles",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "SABCO GRIP SQUUGEE",
+   "size_text": "1EACH",
+   "standard_name": "Squeegee",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "MOCCONA CLASSIC COFF",
+   "size_text": "400GRAM",
+   "standard_name": "Instant coffee",
+   "brand": "Moccona",
+   "category": "coffee"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN CAGE FRE",
+   "size_text": "900GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "BONDS WOMENS SOCKS",
+   "size_text": "2PACK",
+   "standard_name": "Women's socks",
+   "brand": "Bonds",
+   "category": "socks"
+  },
+  {
+   "receipt_name": "WMENS BONDS LOGO SCK",
+   "size_text": "4PACK",
+   "standard_name": "Women's socks",
+   "brand": "Bonds",
+   "category": "socks"
+  },
+  {
+   "receipt_name": "CLS TURKISH PIDE",
+   "size_text": "400GRAM",
+   "standard_name": "Turkish bread",
+   "brand": "Coles",
+   "category": "bread"
+  },
+  {
+   "receipt_name": "CLS CHKN BRST MINCE",
+   "size_text": "500GRAM",
+   "standard_name": "Chicken mince",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "PLASTIC BUCKET 9.6L",
+   "size_text": "1EACH",
+   "standard_name": "Bucket",
+   "brand": null,
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "CUCINA FUSILLI",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Cucina",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "PALMOLIVE NATURALS S",
+   "size_text": "360GRAM",
+   "standard_name": "Bar soap",
+   "brand": "Palmolive",
+   "category": "body"
+  },
+  {
+   "receipt_name": "COLES SUGAR RAW",
+   "size_text": "2KG",
+   "standard_name": "Raw sugar",
+   "brand": "Coles",
+   "category": "baking"
+  },
+  {
+   "receipt_name": "Sabco Lightning Mop",
+   "size_text": "1EACH",
+   "standard_name": "Mop",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "SABCO SWEEP BROOM",
+   "size_text": "1EACH",
+   "standard_name": "Broom",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "COCOBELLA YOGHURT",
+   "size_text": "500GRAM",
+   "standard_name": "Coconut yoghurt",
+   "brand": "Cocobella",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "MCKENZIE'S GRINDER",
+   "size_text": "200GRAM",
+   "standard_name": "Black pepper",
+   "brand": "McKenzie's",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "HOYTS SESAME SEED:10",
+   "size_text": "100GRAM",
+   "standard_name": "Sesame seeds",
+   "brand": "Hoyts",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "HOYTS ROSEMARY:25 GR",
+   "size_text": "25GRAM",
+   "standard_name": "Dried rosemary",
+   "brand": "Hoyts",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "CAMPBELLS REAL STOCK",
+   "size_text": "1LITRE",
+   "standard_name": "Stock",
+   "brand": "Campbell's",
+   "category": "soup"
+  },
+  {
+   "receipt_name": "SOAP DISPENSER SPONG",
+   "size_text": "1EACH",
+   "standard_name": "Soap dispensing sponge",
+   "brand": null,
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "COLES PACKAGING TAPE",
+   "size_text": "3PACK",
+   "standard_name": "Packaging tape",
+   "brand": "Coles",
+   "category": "stationery"
+  },
+  {
+   "receipt_name": "SLEEVED PARSLEY",
+   "size_text": "1BUNCH",
+   "standard_name": "Parsley",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "KB'S COOKED PRAWNS",
+   "size_text": "500GRAM",
+   "standard_name": "Cooked prawns",
+   "brand": "KB's",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "COLES CHILLI CRUSHED",
+   "size_text": "230GRAM",
+   "standard_name": "Crushed chilli",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "STICKY TAPE REFILLS",
+   "size_text": "4PACK",
+   "standard_name": "Sticky tape",
+   "brand": null,
+   "category": "stationery"
+  },
+  {
+   "receipt_name": "COLES BRIOCHE BUNS",
+   "size_text": "200GRAM",
+   "standard_name": "Brioche buns",
+   "brand": "Coles",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "CLS CKN TENDER GREEK",
+   "size_text": "300GRAM",
+   "standard_name": "Chicken tenderloins",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "BROCCOLI",
+   "size_text": "PERKG",
+   "standard_name": "Broccoli",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "CLS CHKN GREEK GLAZE",
+   "size_text": "1KG",
+   "standard_name": "Marinated chicken",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "MISSION MINI WRAPS W",
+   "size_text": "384GRAM",
+   "standard_name": "Wraps",
+   "brand": "Mission",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "COLES FLOOR CLEANER",
+   "size_text": "750ML",
+   "standard_name": "Floor cleaner",
+   "brand": "Coles",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "PARTY PASTA BOWL",
+   "size_text": "1EACH",
+   "standard_name": "Party bowls",
+   "brand": null,
+   "category": "party"
+  },
+  {
+   "receipt_name": "PARTY LARGE PLATE",
+   "size_text": "1EACH",
+   "standard_name": "Party plates",
+   "brand": null,
+   "category": "party"
+  },
+  {
+   "receipt_name": "CLS CHKN BREAST SML",
+   "size_text": "PERKG",
+   "standard_name": "Chicken breast",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "BROWN ONIONS",
+   "size_text": "1KG",
+   "standard_name": "Brown onions",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "JW SALMON SMOKED",
+   "size_text": "95GRAM",
+   "standard_name": "Canned salmon",
+   "brand": "John West",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "COLES TUNA LEMON",
+   "size_text": "95GRAM",
+   "standard_name": "Canned tuna",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "GARLIC PASTE",
+   "size_text": "140GRAM",
+   "standard_name": "Garlic paste",
+   "brand": null,
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "GC PINE MANGO DRINK",
+   "size_text": "1LITRE",
+   "standard_name": "Fruit drink",
+   "brand": "Golden Circle",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "SABCO CLEANLINE DUST",
+   "size_text": "1EACH",
+   "standard_name": "Dustpan set",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "CREW SOCKS",
+   "size_text": "4PACK",
+   "standard_name": "Socks",
+   "brand": null,
+   "category": "socks"
+  },
+  {
+   "receipt_name": "SWEET CORN",
+   "size_text": "3PACK",
+   "standard_name": "Sweet corn",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "MASTERFOODS SEASONIN",
+   "size_text": "200GRAM",
+   "standard_name": "Seasoning",
+   "brand": "MasterFoods",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "HEINZ SERIOUSLY GOOD",
+   "size_text": "295ML",
+   "standard_name": "Mayonnaise",
+   "brand": "Heinz",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "CLS TURKISH ROLLS",
+   "size_text": "400GRAM",
+   "standard_name": "Turkish rolls",
+   "brand": "Coles",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "STARTER SET",
+   "size_text": "3PACK",
+   "standard_name": "Food container set",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "COLES GARL BREAD 2PK",
+   "size_text": "450GRAM",
+   "standard_name": "Garlic bread",
+   "brand": "Coles",
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES DOM CLEAN WIPE",
+   "size_text": "10PACK",
+   "standard_name": "Cleaning wipes",
+   "brand": "Coles",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "CHOPPING BOARD",
+   "size_text": "1EACH",
+   "standard_name": "Chopping board",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "ICEBERG LETTUCE",
+   "size_text": "1EACH",
+   "standard_name": "Lettuce",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "SISTEMA ULTRA",
+   "size_text": "700ML",
+   "standard_name": "Food container",
+   "brand": "Sistema",
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "MIXING BOWL",
+   "size_text": "2LITRE",
+   "standard_name": "Mixing bowl",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "VEGEMITE SCROLL",
+   "size_text": "1EACH",
+   "standard_name": "Vegemite scroll",
+   "brand": null,
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "COLES PIKELETS 8PK",
+   "size_text": "200GRAM",
+   "standard_name": "Pikelets",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "DISNEY PRINCESS DOLL",
+   "size_text": "1EACH",
+   "standard_name": "Doll",
+   "brand": "Disney",
+   "category": "toys"
+  },
+  {
+   "receipt_name": "MB CREATE MINI FRIDG",
+   "size_text": "1EACH",
+   "standard_name": "Mini fridge craft kit",
+   "brand": null,
+   "category": "toys"
+  },
+  {
+   "receipt_name": "VALIA KIDS YOGRT L/F",
+   "size_text": "140GRAM",
+   "standard_name": "Kids yoghurt",
+   "brand": "Valia",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "YOPRO YOG STRAWB",
+   "size_text": "160GRAM",
+   "standard_name": "Protein yoghurt",
+   "brand": "YoPro",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "COLES CHAR SIU PORK",
+   "size_text": "PERKG",
+   "standard_name": "Char siu pork",
+   "brand": "Coles",
+   "category": "ready"
+  },
+  {
+   "receipt_name": "COLES SIMPLY PASTE",
+   "size_text": "140GRAM",
+   "standard_name": "Tomato paste",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "GOLDEN CIRCLE DRINK",
+   "size_text": "1LITRE",
+   "standard_name": "Fruit drink",
+   "brand": "Golden Circle",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "LEGGOS PASTA SAUCE",
+   "size_text": "550GRAM",
+   "standard_name": "Pasta sauce",
+   "brand": "Leggo's",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES NAT GREEK YOGH",
+   "size_text": "1KG",
+   "standard_name": "Greek yoghurt",
+   "brand": "Coles",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "COLES CHICK VEG PIES",
+   "size_text": "700GRAM",
+   "standard_name": "Chicken & vegetable pies",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "COLES SIMPLY PEAS",
+   "size_text": "1KG",
+   "standard_name": "Frozen peas",
+   "brand": "Coles",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "COLES FRZ BEEF PIES",
+   "size_text": "700GRAM",
+   "standard_name": "Beef pies",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "BANANAS",
+   "size_text": "PERKG",
+   "standard_name": "Bananas",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN FREE RNG",
+   "size_text": "700GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "FAIRY PLATINUM PLUS",
+   "size_text": "70PACK",
+   "standard_name": "Dishwasher tablets",
+   "brand": "Fairy",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "CHEETOS CHEESE & BAC",
+   "size_text": "90GRAM",
+   "standard_name": "Cheese snacks",
+   "brand": "Cheetos",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "WHOLEMEAL SANDWICH L",
+   "size_text": "680GRAM",
+   "standard_name": "Wholemeal bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "HANS MILD SALAMI",
+   "size_text": "PERKG",
+   "standard_name": "Salami",
+   "brand": "Hans",
+   "category": "deli"
+  },
+  {
+   "receipt_name": "CLS CHKN WINGS HONEY",
+   "size_text": "1KG",
+   "standard_name": "Chicken wings",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "CLS RSPCA CKN BREAST",
+   "size_text": "PERKG",
+   "standard_name": "Chicken breast",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "FRESH DONUTS CINNAMO",
+   "size_text": "6PACK",
+   "standard_name": "Cinnamon donuts",
+   "brand": null,
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "MISSION WRAPS SPINAC",
+   "size_text": "567GRAM",
+   "standard_name": "Wraps",
+   "brand": "Mission",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "KETTLE POTATO CHIPS",
+   "size_text": "165GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Kettle",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "JW SARDINES TOMATO",
+   "size_text": "110GRAM",
+   "standard_name": "Canned sardines",
+   "brand": "John West",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "SHREDDED COCONUT",
+   "size_text": "375GRAM",
+   "standard_name": "Shredded coconut",
+   "brand": null,
+   "category": "baking"
+  },
+  {
+   "receipt_name": "COLES PASTA SPAGHETT",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Coles",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "SABCO SS TOILET SET",
+   "size_text": "1EACH",
+   "standard_name": "Toilet brush set",
+   "brand": "Sabco",
+   "category": "cleantools"
+  },
+  {
+   "receipt_name": "COLES ROAST CHKN WH",
+   "size_text": "1EACH",
+   "standard_name": "Roast chicken",
+   "brand": "Coles",
+   "category": "ready"
+  },
+  {
+   "receipt_name": "12 BLEND SOUP MIX",
+   "size_text": "375GRAM",
+   "standard_name": "Soup mix",
+   "brand": null,
+   "category": "soup"
+  },
+  {
+   "receipt_name": "COLES SNAP CLIPS",
+   "size_text": "10PACK",
+   "standard_name": "Bag clips",
+   "brand": "Coles",
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "KRAFT MAC CHEESY",
+   "size_text": "205GRAM",
+   "standard_name": "Mac and cheese",
+   "brand": "Kraft",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "COLES PLAIN FLOUR",
+   "size_text": "1KG",
+   "standard_name": "Plain flour",
+   "brand": "Coles",
+   "category": "baking"
+  },
+  {
+   "receipt_name": "STEGGLES CH FINGERS",
+   "size_text": "400GRAM",
+   "standard_name": "Chicken fingers",
+   "brand": "Steggles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "COLES JAM DONUTS",
+   "size_text": "6PACK",
+   "standard_name": "Jam donuts",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "ELMERS SCHOOL GLUE",
+   "size_text": "225ML",
+   "standard_name": "School glue",
+   "brand": "Elmer's",
+   "category": "school"
+  },
+  {
+   "receipt_name": "WHOLEMEAL TOAST LOAF",
+   "size_text": "680GRAM",
+   "standard_name": "Wholemeal bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "SLICED MUSHROOMS",
+   "size_text": "500GRAM",
+   "standard_name": "Mushrooms",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES MINCED GARLIC",
+   "size_text": "500GRAM",
+   "standard_name": "Minced garlic",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES DINO NUGGETS",
+   "size_text": "1KG",
+   "standard_name": "Chicken nuggets",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "BRUSHED POTATOES",
+   "size_text": "2KG",
+   "standard_name": "Potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "I'MPERFECT SWT POTS",
+   "size_text": "1.5KG",
+   "standard_name": "Sweet potato",
+   "brand": "Coles",
+   "category": "veg"
+  },
+  {
+   "receipt_name": "MISSION RED SOD WRAP",
+   "size_text": "567GRAM",
+   "standard_name": "Wraps",
+   "brand": "Mission",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "SCHWARZKOPF TAFT",
+   "size_text": "250GRAM",
+   "standard_name": "Hair styling",
+   "brand": "Schwarzkopf",
+   "category": "hair"
+  },
+  {
+   "receipt_name": "NIVEA SUN KIDS PROTE",
+   "size_text": "270ML",
+   "standard_name": "Kids sunscreen",
+   "brand": "Nivea",
+   "category": "body"
+  },
+  {
+   "receipt_name": "COLES CHICK PEAS:400",
+   "size_text": "420GRAM",
+   "standard_name": "Canned chickpeas",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "COLES RED BEANS",
+   "size_text": "420GRAM",
+   "standard_name": "Red kidney beans",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "CROOK AOI UMBRELLA",
+   "size_text": "1EACH",
+   "standard_name": "Umbrella",
+   "brand": null,
+   "category": "umbrella"
+  },
+  {
+   "receipt_name": "ARNOTTS SHORTBREAD C",
+   "size_text": "250GRAM",
+   "standard_name": "Shortbread biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "WHOLEMEAL SANDWICH L",
+   "size_text": "800GRAM",
+   "standard_name": "Wholemeal bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES LRG RAYS TOTE",
+   "size_text": "1EACH",
+   "standard_name": "Tote bag",
+   "brand": "Coles",
+   "category": "bags"
+  },
+  {
+   "receipt_name": "TOSTITOS",
+   "size_text": "175GRAM",
+   "standard_name": "Corn chips",
+   "brand": "Tostitos",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "NESTLE MILO DUO BREA",
+   "size_text": "580GRAM",
+   "standard_name": "Milo cereal",
+   "brand": "Nestle",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "KB BASA FILLETS 1KG",
+   "size_text": "1KG",
+   "standard_name": "Basa fillets",
+   "brand": "KB's",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "PARMESAN & ONION",
+   "size_text": "1EACH",
+   "standard_name": "Cheese & onion bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "SPINACH HERB WRAP",
+   "size_text": "5PACK",
+   "standard_name": "Wraps",
+   "brand": null,
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "COLES BREADSTICKS",
+   "size_text": "125GRAM",
+   "standard_name": "Breadsticks",
+   "brand": "Coles",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES ASIA SOY SAUCE",
+   "size_text": "500ML",
+   "standard_name": "Soy sauce",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES AUS HONEY",
+   "size_text": "500GRAM",
+   "standard_name": "Honey",
+   "brand": "Coles",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "COLES FOUR BEAN MIX",
+   "size_text": "420GRAM",
+   "standard_name": "Four bean mix",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "COLES ASIAN RICE WIN",
+   "size_text": "340ML",
+   "standard_name": "Rice wine vinegar",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "MINI ROLLS CHOCOLATE",
+   "size_text": "115GRAM",
+   "standard_name": "Chocolate mini rolls",
+   "brand": null,
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "COLES PASTA LGE SPI",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Coles",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "SPAGHETTI AND MEATBA",
+   "size_text": "260GRAM",
+   "standard_name": "Spaghetti & meatballs",
+   "brand": null,
+   "category": "ready"
+  },
+  {
+   "receipt_name": "LILYDALE CKN HONEY",
+   "size_text": "500GRAM",
+   "standard_name": "Marinated chicken",
+   "brand": "Lilydale",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "COLES COCKTAIL BEEF",
+   "size_text": "240GRAM",
+   "standard_name": "Cocktail sausages",
+   "brand": "Coles",
+   "category": "deli"
+  },
+  {
+   "receipt_name": "COLES STACKED CHIPS",
+   "size_text": "160GRAM",
+   "standard_name": "Stacked chips",
+   "brand": "Coles",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES SPRING ROLLS",
+   "size_text": "270GRAM",
+   "standard_name": "Spring rolls",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "INDO MIE INSTANT FRI",
+   "size_text": "400GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Indomie",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "PECKISH RICE CRACKER",
+   "size_text": "90GRAM",
+   "standard_name": "Rice crackers",
+   "brand": "Peckish",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "FARMERS UNION NAS KI",
+   "size_text": "130GRAM",
+   "standard_name": "Kids yoghurt",
+   "brand": "Farmers Union",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "COLES SOFT WRAPS",
+   "size_text": "360GRAM",
+   "standard_name": "Wraps",
+   "brand": "Coles",
+   "category": "wraps"
+  },
+  {
+   "receipt_name": "INDO MIE INSTANT FRI",
+   "size_text": "425GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Indomie",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "BUNDY FRUIT DRINK 35",
+   "size_text": "500ML",
+   "standard_name": "Fruit drink",
+   "brand": "Bundaberg",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "CHEETOS PUFFS 80G",
+   "size_text": "80GRAM",
+   "standard_name": "Cheese puffs",
+   "brand": "Cheetos",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "LUNCH CUBE",
+   "size_text": "2LITRE",
+   "standard_name": "Lunch box",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "LUNCH COOLER",
+   "size_text": "1EACH",
+   "standard_name": "Lunch box",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "CLS CHKN BRST DICED",
+   "size_text": "500GRAM",
+   "standard_name": "Diced chicken breast",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "AVOCADO 5pk",
+   "size_text": "",
+   "standard_name": "Avocados",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "GREEN ZUCCHINI",
+   "size_text": "PERKG",
+   "standard_name": "Zucchini",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "MILO CEREAL 990G",
+   "size_text": "990GRAM",
+   "standard_name": "Milo cereal",
+   "brand": "Nestle",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "OREO MULTIPACK",
+   "size_text": "204GRAM",
+   "standard_name": "Oreo biscuits",
+   "brand": "Oreo",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "CLS CHKN BREAST LARG",
+   "size_text": "PERKG",
+   "standard_name": "Chicken breast",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "CLS CHICKEN MINCE",
+   "size_text": "500GRAM",
+   "standard_name": "Chicken mince",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "REAL FOODS CORN THIN",
+   "size_text": "150GRAM",
+   "standard_name": "Corn thins",
+   "brand": "Real Foods",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "FYFE FAMILY FREE RAN",
+   "size_text": "700GRAM",
+   "standard_name": "Eggs",
+   "brand": "Fyfe Family",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "DRUMSTICK MINI",
+   "size_text": "490ML",
+   "standard_name": "Ice cream cones",
+   "brand": "Drumstick",
+   "category": "icecream"
+  },
+  {
+   "receipt_name": "STRAWBERRIES",
+   "size_text": "250GRAM",
+   "standard_name": "Strawberries",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "BEGA CHEESE BURG SLC",
+   "size_text": "250GRAM",
+   "standard_name": "Burger cheese slices",
+   "brand": "Bega",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "GOLD KIWIFRUIT 6PACK",
+   "size_text": "6PACK",
+   "standard_name": "Kiwifruit",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "RED DEL APPLES 1KG",
+   "size_text": "1KG",
+   "standard_name": "Apples",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "BROWN ONIONS",
+   "size_text": "PERKG",
+   "standard_name": "Brown onions",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "CADBURY BLOCK ROAST",
+   "size_text": "180GRAM",
+   "standard_name": "Chocolate block",
+   "brand": "Cadbury",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "ARNOTTS CHOC MINT SL",
+   "size_text": "200GRAM",
+   "standard_name": "Mint slice biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "ORIGINAL JUICE CO CI",
+   "size_text": "1.5LITRE",
+   "standard_name": "Juice",
+   "brand": "The Original Juice Co",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "COLES TOMATO PASTE",
+   "size_text": "500GRAM",
+   "standard_name": "Tomato paste",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES LITE MILK",
+   "size_text": "3LITRE",
+   "standard_name": "Light milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "CARROTS",
+   "size_text": "PERKG",
+   "standard_name": "Carrots",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "DOUBLE D SMART SWEET",
+   "size_text": "35GRAM",
+   "standard_name": "Sugar-free lollies",
+   "brand": "Double D",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "NATURE'S WAY KID SMA",
+   "size_text": "60PACK",
+   "standard_name": "Kids vitamins",
+   "brand": "Nature's Way",
+   "category": "vitamins"
+  },
+  {
+   "receipt_name": "REESE'S PEANUT BUTTE",
+   "size_text": "472ML",
+   "standard_name": "Ice cream",
+   "brand": "Reese's",
+   "category": "icecream"
+  },
+  {
+   "receipt_name": "COLES EGGS FREE RANG",
+   "size_text": "800GRAM",
+   "standard_name": "Eggs",
+   "brand": "Coles",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "WRAP KENT PUMPKIN",
+   "size_text": "PERKG",
+   "standard_name": "Pumpkin",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "DORITOS NACHO CHEESE",
+   "size_text": "170GRAM",
+   "standard_name": "Corn chips",
+   "brand": "Doritos",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "DORITOS CHHESE SUPRE",
+   "size_text": "170GRAM",
+   "standard_name": "Corn chips",
+   "brand": "Doritos",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COUNTRY LADLE SOUP",
+   "size_text": "500GRAM",
+   "standard_name": "Soup",
+   "brand": "Country Ladle",
+   "category": "soup"
+  },
+  {
+   "receipt_name": "TIGER VIENNA",
+   "size_text": "1EACH",
+   "standard_name": "Vienna bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES PROBIOTIC DRIN",
+   "size_text": "305ML",
+   "standard_name": "Probiotic drink",
+   "brand": "Coles",
+   "category": "healthdrinks"
+  },
+  {
+   "receipt_name": "MCKENZIE'S CHANA DAL",
+   "size_text": "375GRAM",
+   "standard_name": "Chana dal",
+   "brand": "McKenzie's",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "SENG PRAWN PORK D",
+   "size_text": "500GRAM",
+   "standard_name": "Dumplings",
+   "brand": null,
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "I&J FISH TENDERS",
+   "size_text": "320GRAM",
+   "standard_name": "Crumbed fish",
+   "brand": "I&J",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "KB TEMPURA PRAWNS",
+   "size_text": "300GRAM",
+   "standard_name": "Tempura prawns",
+   "brand": "KB's",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "CRAYOLA CRAYONS TUCK",
+   "size_text": "24PACK",
+   "standard_name": "Crayons",
+   "brand": "Crayola",
+   "category": "school"
+  },
+  {
+   "receipt_name": "PRAISE DRESSING RANC",
+   "size_text": "330ML",
+   "standard_name": "Ranch dressing",
+   "brand": "Praise",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "CUT WATERMELON",
+   "size_text": "PERKG",
+   "standard_name": "Watermelon",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "MASTERFOODS SQUEEZY",
+   "size_text": "475ML",
+   "standard_name": "Table sauce",
+   "brand": "MasterFoods",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "CENOVIS VITAMIN D3",
+   "size_text": "200PACK",
+   "standard_name": "Vitamin D",
+   "brand": "Cenovis",
+   "category": "vitamins"
+  },
+  {
+   "receipt_name": "SNACKING CARROTS",
+   "size_text": "250GRAM",
+   "standard_name": "Baby carrots",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "I'M PERFECT ONIONS",
+   "size_text": "2KG",
+   "standard_name": "Brown onions",
+   "brand": "Coles",
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES TOTE BAG",
+   "size_text": "1EACH",
+   "standard_name": "Tote bag",
+   "brand": "Coles",
+   "category": "bags"
+  },
+  {
+   "receipt_name": "BABY SPIN & ROCK SLD",
+   "size_text": "120GRAM",
+   "standard_name": "Spinach & rocket salad",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "4 LEAF SALAD MIX",
+   "size_text": "120GRAM",
+   "standard_name": "Salad leaves",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "DOUBLE D SWEETS BERR",
+   "size_text": "35GRAM",
+   "standard_name": "Sugar-free lollies",
+   "brand": "Double D",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "JW TUNA JALAPENO",
+   "size_text": "95GRAM",
+   "standard_name": "Canned tuna",
+   "brand": "John West",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "STONE BAKED PANE DI",
+   "size_text": "1EACH",
+   "standard_name": "Bread loaf",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES LITE MILK",
+   "size_text": "2LITRE",
+   "standard_name": "Light milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "SAMYANG RAMEN CHEESE",
+   "size_text": "700GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Samyang",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "INDO MIE NOODLES:MI",
+   "size_text": "425GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Indomie",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "FIVEAM YOGHURT GREE",
+   "size_text": "700GRAM",
+   "standard_name": "Greek yoghurt",
+   "brand": "Five:am",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "BEGA 8PK STRINGERS",
+   "size_text": "160GRAM",
+   "standard_name": "Cheese sticks",
+   "brand": "Bega",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "COLES FILLET CRUMBED",
+   "size_text": "425GRAM",
+   "standard_name": "Crumbed fish",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "KBS RAW PRAWNS TAIL",
+   "size_text": "1KG",
+   "standard_name": "Raw prawns",
+   "brand": "KB's",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "COLES KITKAT SLICE",
+   "size_text": "190GRAM",
+   "standard_name": "KitKat slice",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "BIRDS EYE HASH BROWN",
+   "size_text": "800GRAM",
+   "standard_name": "Hash browns",
+   "brand": "Birds Eye",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "COLES BABY CARROTS",
+   "size_text": "500GRAM",
+   "standard_name": "Baby carrots",
+   "brand": "Coles",
+   "category": "veg"
+  },
+  {
+   "receipt_name": "SNACKS",
+   "size_text": "",
+   "standard_name": "Snacks",
+   "brand": null,
+   "category": "nuts"
+  },
+  {
+   "receipt_name": "WASHED POTATOES",
+   "size_text": "2KG",
+   "standard_name": "Potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES PASTA BOWTIES",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Coles",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "BTNCA RM SPRY 236ML",
+   "size_text": "236ML",
+   "standard_name": "Room spray",
+   "brand": "Air Wick",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "CL SANDWICH SLICE LT",
+   "size_text": "500GRAM",
+   "standard_name": "Light cheese slices",
+   "brand": "Coles",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "WARDS BAKING POWDER",
+   "size_text": "125GRAM",
+   "standard_name": "Baking powder",
+   "brand": "Wards",
+   "category": "baking"
+  },
+  {
+   "receipt_name": "WW CORNFLOUR",
+   "size_text": "300GRAM",
+   "standard_name": "Cornflour",
+   "brand": "White Wings",
+   "category": "baking"
+  },
+  {
+   "receipt_name": "HERITAGE BRANDS OIL",
+   "size_text": "100ML",
+   "standard_name": "Oil",
+   "brand": "Heritage Brands",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "CB VEGAN BURGER SAUC",
+   "size_text": "365ML",
+   "standard_name": "Burger sauce",
+   "brand": null,
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES CUMIN SEEDS GR",
+   "size_text": "42GRAM",
+   "standard_name": "Ground cumin",
+   "brand": "Coles",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "ELVIVE HYALURON COND",
+   "size_text": "340ML",
+   "standard_name": "Conditioner",
+   "brand": "Elvive",
+   "category": "hair"
+  },
+  {
+   "receipt_name": "SHAN CHICKEN BIRYANI",
+   "size_text": "60GRAM",
+   "standard_name": "Biryani spice mix",
+   "brand": "Shan",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "COLES CINNAMON GROUN",
+   "size_text": "41GRAM",
+   "standard_name": "Ground cinnamon",
+   "brand": "Coles",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "NESTLE KIT KAT CHOCO",
+   "size_text": "42GRAM",
+   "standard_name": "Chocolate bar",
+   "brand": "KitKat",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "KETTLE BBQ CHICKEN",
+   "size_text": "150GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Kettle",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "CS GREEN OAK LETTUCE",
+   "size_text": "1EACH",
+   "standard_name": "Lettuce",
+   "brand": "Coles",
+   "category": "salad"
+  },
+  {
+   "receipt_name": "PAK CHOY",
+   "size_text": "1BUNCH",
+   "standard_name": "Pak choy",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES DAIRY FC MILK",
+   "size_text": "1LITRE",
+   "standard_name": "Full cream milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "HARPIC WHITE & SHINE",
+   "size_text": "450ML",
+   "standard_name": "Toilet cleaner gel",
+   "brand": "Harpic",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "OREO SOUR PATCH KIDS",
+   "size_text": "136GRAM",
+   "standard_name": "Oreo biscuits",
+   "brand": "Oreo",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "QUILTON FACIAL TISSU",
+   "size_text": "684SHEET",
+   "standard_name": "Tissues",
+   "brand": "Quilton",
+   "category": "toiletpaper"
+  },
+  {
+   "receipt_name": "HARPIC BLUE POWER BL",
+   "size_text": "39GRAM",
+   "standard_name": "Toilet cleaner block",
+   "brand": "Harpic",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "MCCAIN FZ HASH BROWN",
+   "size_text": "750GRAM",
+   "standard_name": "Hash browns",
+   "brand": "McCain",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "CLS D CHOC MUF 9PK",
+   "size_text": "315GRAM",
+   "standard_name": "Chocolate muffins",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "EASY OFF BAM OVEN BB",
+   "size_text": "750ML",
+   "standard_name": "Oven & BBQ cleaner",
+   "brand": "Easy-Off Bam",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "EASY OFF BAM CLEANIN",
+   "size_text": "750ML",
+   "standard_name": "Multipurpose cleaner",
+   "brand": "Easy-Off Bam",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "BIRDS EYE COUNTRY HA",
+   "size_text": "1KG",
+   "standard_name": "Frozen mixed vegetables",
+   "brand": "Birds Eye",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "COLES CLEANER BATH",
+   "size_text": "750ML",
+   "standard_name": "Bathroom cleaner",
+   "brand": "Coles",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "MONIKA CHINESE NOODL",
+   "size_text": "225GRAM",
+   "standard_name": "Noodles",
+   "brand": null,
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "COLES CANOLA OIL",
+   "size_text": "2LITRE",
+   "standard_name": "Canola oil",
+   "brand": "Coles",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "CONTINENTAL RCP MIX",
+   "size_text": "50GRAM",
+   "standard_name": "Recipe base mix",
+   "brand": "Continental",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "COLES FRUIT MNC PIES",
+   "size_text": "360GRAM",
+   "standard_name": "Fruit mince pies",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "COLES TABLE SALT",
+   "size_text": "1KG",
+   "standard_name": "Salt",
+   "brand": "Coles",
+   "category": "spices"
+  },
+  {
+   "receipt_name": "PATTU MUNG DHAL",
+   "size_text": "1KG",
+   "standard_name": "Mung dal",
+   "brand": "Pattu",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "CHICK PEAS TYSON",
+   "size_text": "1KG",
+   "standard_name": "Dried chickpeas",
+   "brand": null,
+   "category": "grains"
+  },
+  {
+   "receipt_name": "ORANGE PP",
+   "size_text": "2KG",
+   "standard_name": "Oranges",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "ARNOTTS BISCUITS MAL",
+   "size_text": "250GRAM",
+   "standard_name": "Malt biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "COLES RICE JASMINE",
+   "size_text": "2KG",
+   "standard_name": "Jasmine rice",
+   "brand": "Coles",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "COLES RICE BASMATI",
+   "size_text": "1KG",
+   "standard_name": "Basmati rice",
+   "brand": "Coles",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "JALNA GREEK STYLE DY",
+   "size_text": "1KG",
+   "standard_name": "Greek yoghurt",
+   "brand": "Jalna",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "GIPPSLAND PASSION",
+   "size_text": "700GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "Gippsland Dairy",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "GIPPSLAND TWIST DAIR",
+   "size_text": "700GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "Gippsland Dairy",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "NESTLE NESQUIK CEREA",
+   "size_text": "600GRAM",
+   "standard_name": "Nesquik cereal",
+   "brand": "Nestle",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "4 LEAF BLEND",
+   "size_text": "200GRAM",
+   "standard_name": "Salad leaves",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "ORGANIC BANANAS",
+   "size_text": "PERKG",
+   "standard_name": "Bananas",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "ROYAL GALA APPLES",
+   "size_text": "PERKG",
+   "standard_name": "Apples",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "ORGANIC AVOCADO",
+   "size_text": "1EACH",
+   "standard_name": "Avocados",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "BABY BROCCOLI",
+   "size_text": "1BUNCH",
+   "standard_name": "Broccolini",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES BEEF SAUSAGE",
+   "size_text": "550GRAM",
+   "standard_name": "Beef sausages",
+   "brand": "Coles",
+   "category": "pork"
+  },
+  {
+   "receipt_name": "COLES DAIRY FC MILK",
+   "size_text": "2LITRE",
+   "standard_name": "Full cream milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "COLES RICE BASMATI",
+   "size_text": "5KG",
+   "standard_name": "Basmati rice",
+   "brand": "Coles",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "COLES EGGS FR RANGE",
+   "size_text": "600GRAM",
+   "standard_name": "Eggs",
+   "brand": "Coles",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "RAW C PURE NATURAL C",
+   "size_text": "1LITRE",
+   "standard_name": "Coconut water",
+   "brand": "Raw C",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "DEVOND SHRED BLEND",
+   "size_text": "750GRAM",
+   "standard_name": "Shredded cheese",
+   "brand": "Devondale",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "ZIPLOC STORAGE BAGS",
+   "size_text": "12PACK",
+   "standard_name": "Storage bags",
+   "brand": "Ziploc",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "CLS CHICKEN WHOLE XL",
+   "size_text": "PERKG",
+   "standard_name": "Whole chicken",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "RED WASHED POTATOES",
+   "size_text": "2KG",
+   "standard_name": "Potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "PROLIVE BIOTIC DRINK",
+   "size_text": "520ML",
+   "standard_name": "Probiotic drink",
+   "brand": "ProLive",
+   "category": "healthdrinks"
+  },
+  {
+   "receipt_name": "COLES SAUSAGE",
+   "size_text": "550GRAM",
+   "standard_name": "Sausages",
+   "brand": "Coles",
+   "category": "pork"
+  },
+  {
+   "receipt_name": "PISTA AND ALMOND",
+   "size_text": "231GRAM",
+   "standard_name": "Pistachio & almond snack",
+   "brand": null,
+   "category": "nuts"
+  },
+  {
+   "receipt_name": "RED ONIONS",
+   "size_text": "1KG",
+   "standard_name": "Red onions",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "SQUISHY SPACE BALL",
+   "size_text": "1EACH",
+   "standard_name": "Squishy ball",
+   "brand": null,
+   "category": "toys"
+  },
+  {
+   "receipt_name": "SMITHS SALT VINEGAR",
+   "size_text": "170GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "STEGGLES DINOSNACK",
+   "size_text": "1KG",
+   "standard_name": "Chicken nuggets",
+   "brand": "Steggles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "POCKY C&C BISCUIT",
+   "size_text": "40GRAM",
+   "standard_name": "Pocky biscuit sticks",
+   "brand": "Pocky",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "COLES STIRFRY VEG",
+   "size_text": "500GRAM",
+   "standard_name": "Stir-fry vegetables",
+   "brand": "Coles",
+   "category": "veg"
+  },
+  {
+   "receipt_name": "MCVITIES DIGESTIVES",
+   "size_text": "266GRAM",
+   "standard_name": "Digestive biscuits",
+   "brand": "McVitie's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "BABY CUCUMBER 250G",
+   "size_text": "250GRAM",
+   "standard_name": "Baby cucumbers",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "GOURMET TOMATOES",
+   "size_text": "PERKG",
+   "standard_name": "Tomatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "JOHNWEST TUNA CHILLI",
+   "size_text": "95GRAM",
+   "standard_name": "Canned tuna",
+   "brand": "John West",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "NESTLE CEREAL MILO",
+   "size_text": "350GRAM",
+   "standard_name": "Milo cereal",
+   "brand": "Nestle",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "CRUNCHY PARTY MIX",
+   "size_text": "400GRAM",
+   "standard_name": "Party mix",
+   "brand": null,
+   "category": "nuts"
+  },
+  {
+   "receipt_name": "KINDER JOY 20G",
+   "size_text": "20GRAM",
+   "standard_name": "Kinder Joy",
+   "brand": "Kinder",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "QUILTON 3 PLY TOILET",
+   "size_text": "3600SHEET",
+   "standard_name": "Toilet paper",
+   "brand": "Quilton",
+   "category": "toiletpaper"
+  },
+  {
+   "receipt_name": "SMITHS CHICKEN",
+   "size_text": "170GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES KIDS BISCUITS",
+   "size_text": "200GRAM",
+   "standard_name": "Kids biscuits",
+   "brand": "Coles",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "CHILLI LIME SOY CRSP",
+   "size_text": "400GRAM",
+   "standard_name": "Soy crisps",
+   "brand": null,
+   "category": "chips"
+  },
+  {
+   "receipt_name": "3 COLOUR CAPSICUM",
+   "size_text": "500GRAM",
+   "standard_name": "Capsicum",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "CLS PORK SHLDR B/LES",
+   "size_text": "PERKG",
+   "standard_name": "Pork shoulder",
+   "brand": "Coles",
+   "category": "pork"
+  },
+  {
+   "receipt_name": "CLS CHKN WHOLE MED",
+   "size_text": "PERKG",
+   "standard_name": "Whole chicken",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "VETTA PASTA SPIRALS",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Vetta",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "FAIRY PLATINUM PLUS",
+   "size_text": "42PACK",
+   "standard_name": "Dishwasher tablets",
+   "brand": "Fairy",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "JALNA YOGHURT 1KG",
+   "size_text": "1KG",
+   "standard_name": "Yoghurt",
+   "brand": "Jalna",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "OLIVE GROVE CLASSIC",
+   "size_text": "500GRAM",
+   "standard_name": "Margarine",
+   "brand": "Olive Grove",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "COL SANDWICH SLICES",
+   "size_text": "500GRAM",
+   "standard_name": "Cheese slices",
+   "brand": "Coles",
+   "category": "cheese"
+  },
+  {
+   "receipt_name": "VANISH NAPISAN OXI A",
+   "size_text": "2KG",
+   "standard_name": "Laundry stain remover",
+   "brand": "Vanish",
+   "category": "laundry"
+  },
+  {
+   "receipt_name": "COLES CHICKEN CHIPS",
+   "size_text": "1KG",
+   "standard_name": "Frozen chips",
+   "brand": "Coles",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "FLUFFY ULTRA FABRIC",
+   "size_text": "1LITRE",
+   "standard_name": "Fabric softener",
+   "brand": "Fluffy",
+   "category": "laundry"
+  },
+  {
+   "receipt_name": "Maggi 2 Min Chkn Noo",
+   "size_text": "345GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Maggi",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "T&C STRBRY YOGH 600G",
+   "size_text": "600GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "The Collective",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "T&C MANGO PASIONFRT",
+   "size_text": "600GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "The Collective",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "ARNOTTS MILK ARROWRO",
+   "size_text": "250GRAM",
+   "standard_name": "Arrowroot biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "AMOY DARK SOY SAUCE",
+   "size_text": "250ML",
+   "standard_name": "Dark soy sauce",
+   "brand": "Amoy",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "BABY WASHED POTATO",
+   "size_text": "1KG",
+   "standard_name": "Baby potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "MAGNUM CLASSIC",
+   "size_text": "400ML",
+   "standard_name": "Ice cream",
+   "brand": "Magnum",
+   "category": "icecream"
+  },
+  {
+   "receipt_name": "KAN TONG HONEY TERIY",
+   "size_text": "510GRAM",
+   "standard_name": "Stir-fry sauce",
+   "brand": "Kan Tong",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "D/L SALMON SKIN OFF",
+   "size_text": "PERKG",
+   "standard_name": "Salmon fillets",
+   "brand": null,
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "CAULIFLOWER",
+   "size_text": "1EACH",
+   "standard_name": "Cauliflower",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "PINK LADY APPLES",
+   "size_text": "PERKG",
+   "standard_name": "Apples",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "COLES EGGS FR RANGE",
+   "size_text": "700GRAM",
+   "standard_name": "Eggs",
+   "brand": "Coles",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "KINDER CHOCOLATE 4PK",
+   "size_text": "50GRAM",
+   "standard_name": "Chocolate bars",
+   "brand": "Kinder",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "COLES GBREAD BISCUIT",
+   "size_text": "40GRAM",
+   "standard_name": "Gingerbread biscuit",
+   "brand": "Coles",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "CUP MUSHROOMS",
+   "size_text": "200GRAM",
+   "standard_name": "Mushrooms",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "SMITHS CRINKLE BBQ",
+   "size_text": "170GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "HARVEST SANPS PEA TO",
+   "size_text": "120GRAM",
+   "standard_name": "Pea snacks",
+   "brand": "Harvest Snaps",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "PRAISE SESAME MAYO",
+   "size_text": "260GRAM",
+   "standard_name": "Mayonnaise",
+   "brand": "Praise",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "I'M PERFECT CAPSICUM",
+   "size_text": "1KG",
+   "standard_name": "Capsicum",
+   "brand": "Coles",
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES PASTA SPIRAL",
+   "size_text": "500GRAM",
+   "standard_name": "Pasta",
+   "brand": "Coles",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "SMITHS CHEESE ONION",
+   "size_text": "170GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "DOLMIO PASTA SAUCE",
+   "size_text": "600GRAM",
+   "standard_name": "Pasta sauce",
+   "brand": "Dolmio",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "PATTU TOOR DHAL",
+   "size_text": "1KG",
+   "standard_name": "Toor dal",
+   "brand": "Pattu",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "INDOMIE 5PK HOTSPICY",
+   "size_text": "425GRAM",
+   "standard_name": "Instant noodles",
+   "brand": "Indomie",
+   "category": "pasta"
+  },
+  {
+   "receipt_name": "TAMAR VALLEY YOGHURT",
+   "size_text": "700GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "Tamar Valley",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "SERVING BOWL",
+   "size_text": "1EACH",
+   "standard_name": "Serving bowl",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "I&J BASA FILLETS",
+   "size_text": "750GRAM",
+   "standard_name": "Basa fillets",
+   "brand": "I&J",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "KB'S RAW PRAWNS TAIL",
+   "size_text": "500GRAM",
+   "standard_name": "Raw prawns",
+   "brand": "KB's",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "CLS MINI CHOC MUFF",
+   "size_text": "315GRAM",
+   "standard_name": "Chocolate muffins",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "WHOLEMEAL TOAST LOAF",
+   "size_text": "800GRAM",
+   "standard_name": "Wholemeal bread",
+   "brand": null,
+   "category": "bread"
+  },
+  {
+   "receipt_name": "COLES SOY GARLIC",
+   "size_text": "500GRAM",
+   "standard_name": "Soy & garlic sauce",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES PORK CHIPOLATA",
+   "size_text": "550GRAM",
+   "standard_name": "Pork chipolatas",
+   "brand": "Coles",
+   "category": "pork"
+  },
+  {
+   "receipt_name": "I&J RAW PRAWNS TAI",
+   "size_text": "500GRAM",
+   "standard_name": "Raw prawns",
+   "brand": "I&J",
+   "category": "seafood"
+  },
+  {
+   "receipt_name": "COLES PORK LOIN ROAS",
+   "size_text": "PERKG",
+   "standard_name": "Pork loin roast",
+   "brand": "Coles",
+   "category": "pork"
+  },
+  {
+   "receipt_name": "COLES SIMPLY HONEY",
+   "size_text": "400GRAM",
+   "standard_name": "Honey",
+   "brand": "Coles",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "MASTERFOODS SQUEEZY",
+   "size_text": "500ML",
+   "standard_name": "Table sauce",
+   "brand": "MasterFoods",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "LAOGANMA CRISPY CHI",
+   "size_text": "210GRAM",
+   "standard_name": "Crispy chilli oil",
+   "brand": "Lao Gan Ma",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES SIMMER SAUCE",
+   "size_text": "500GRAM",
+   "standard_name": "Simmer sauce",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES SIMPLY FOIL",
+   "size_text": "10METRE",
+   "standard_name": "Aluminium foil",
+   "brand": "Coles",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "COLES SIMPLY CLING",
+   "size_text": "60METRE",
+   "standard_name": "Cling wrap",
+   "brand": "Coles",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "CS BAKING PAPER",
+   "size_text": "20METRE",
+   "standard_name": "Baking paper",
+   "brand": "Coles",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "LILYDALE RST CHKN",
+   "size_text": "1EACH",
+   "standard_name": "Roast chicken",
+   "brand": "Lilydale",
+   "category": "ready"
+  },
+  {
+   "receipt_name": "SMITHS ORIGINAL",
+   "size_text": "170GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "RAIN PONCHO",
+   "size_text": "1EACH",
+   "standard_name": "Rain poncho",
+   "brand": null,
+   "category": "umbrella"
+  },
+  {
+   "receipt_name": "WONDER BREAD VITAMIN",
+   "size_text": "700GRAM",
+   "standard_name": "White bread",
+   "brand": "Wonder",
+   "category": "bread"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN 6 PACK E",
+   "size_text": "350GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "GOLF UMBRELLA",
+   "size_text": "1EACH",
+   "standard_name": "Umbrella",
+   "brand": null,
+   "category": "umbrella"
+  },
+  {
+   "receipt_name": "NATURE'S WAY VITA-GU",
+   "size_text": "120PACK",
+   "standard_name": "Kids vitamins",
+   "brand": "Nature's Way",
+   "category": "vitamins"
+  },
+  {
+   "receipt_name": "SUNGOLD BASMATI RICE",
+   "size_text": "5KG",
+   "standard_name": "Basmati rice",
+   "brand": "Sungold",
+   "category": "grains"
+  },
+  {
+   "receipt_name": "LARGE CHILLER BAG",
+   "size_text": "1EACH",
+   "standard_name": "Cooler bag",
+   "brand": null,
+   "category": "bags"
+  },
+  {
+   "receipt_name": "GIPPSLAND TWIST FLIP",
+   "size_text": "140GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "Gippsland Dairy",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "KAN TONG SAUCE BUTER",
+   "size_text": "485GRAM",
+   "standard_name": "Butter chicken sauce",
+   "brand": "Kan Tong",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES NORI SHEETS",
+   "size_text": "28GRAM",
+   "standard_name": "Nori sheets",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "BABY SPINACH",
+   "size_text": "60GRAM",
+   "standard_name": "Baby spinach",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "BABY ROCKET",
+   "size_text": "60GRAM",
+   "standard_name": "Rocket",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "BOTANICA BY AIR WICK",
+   "size_text": "22ML",
+   "standard_name": "Air freshener refill",
+   "brand": "Air Wick",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "PREPACK CARROTS",
+   "size_text": "1KG",
+   "standard_name": "Carrots",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "DF YOGHURT CARM FIG",
+   "size_text": "600GRAM",
+   "standard_name": "Yoghurt",
+   "brand": "Dairy Farmers",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "BREF PA FRESHFL 50G",
+   "size_text": "50GRAM",
+   "standard_name": "Toilet rim block",
+   "brand": "Bref",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "SMITHS DOUBLE CRUNCH",
+   "size_text": "150GRAM",
+   "standard_name": "Potato chips",
+   "brand": "Smith's",
+   "category": "chips"
+  },
+  {
+   "receipt_name": "COLES LITE MILK",
+   "size_text": "1LITRE",
+   "standard_name": "Light milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "SLEEVED CORIANDER",
+   "size_text": "1BUNCH",
+   "standard_name": "Coriander",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "SKULL FLOWER MASK",
+   "size_text": "1EACH",
+   "standard_name": "Halloween mask",
+   "brand": null,
+   "category": "party"
+  },
+  {
+   "receipt_name": "WITCH'S HAT HEADBAND",
+   "size_text": "1EACH",
+   "standard_name": "Halloween headband",
+   "brand": null,
+   "category": "party"
+  },
+  {
+   "receipt_name": "BE GREEN BEANS",
+   "size_text": "825GRAM",
+   "standard_name": "Frozen green beans",
+   "brand": "Birds Eye",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "KB CHIVES & PRAWN WO",
+   "size_text": "750GRAM",
+   "standard_name": "Prawn wontons",
+   "brand": "KB's",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "MCCAIN FAMILY PEPPER",
+   "size_text": "490GRAM",
+   "standard_name": "Frozen pizza",
+   "brand": "McCain",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "COLES MANGO FRUIT DR",
+   "size_text": "2LITRE",
+   "standard_name": "Fruit drink",
+   "brand": "Coles",
+   "category": "juice"
+  },
+  {
+   "receipt_name": "SAUTE PAN 28CM",
+   "size_text": "",
+   "standard_name": "Saute pan",
+   "brand": null,
+   "category": "kitchenware"
+  },
+  {
+   "receipt_name": "COLES SIMPLY ONION G",
+   "size_text": "510GRAM",
+   "standard_name": "Tomato, onion & garlic pasta sauce",
+   "brand": "Coles",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "WHITE KING TOILET GE",
+   "size_text": "700ML",
+   "standard_name": "Toilet cleaner gel",
+   "brand": "White King",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "JW SALMON CHILLI",
+   "size_text": "95GRAM",
+   "standard_name": "Canned salmon",
+   "brand": "John West",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "CLS CUPCAKE RED VELV",
+   "size_text": "288GRAM",
+   "standard_name": "Red velvet cupcakes",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "FAIRY 5 POWER ACTION",
+   "size_text": "52PACK",
+   "standard_name": "Dishwasher tablets",
+   "brand": "Fairy",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "KESTREL POTATO",
+   "size_text": "2KG",
+   "standard_name": "Potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "KENSINGTON MANGOES",
+   "size_text": "1EACH",
+   "standard_name": "Mangoes",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "CUP MUSHROOMS",
+   "size_text": "500GRAM",
+   "standard_name": "Mushrooms",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "RED ONIONS",
+   "size_text": "PERKG",
+   "standard_name": "Red onions",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES SC TENDERS",
+   "size_text": "1KG",
+   "standard_name": "Chicken tenders",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "RED CAPSICUMS",
+   "size_text": "PERKG",
+   "standard_name": "Capsicum",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES CHICKEN KEBABS",
+   "size_text": "375GRAM",
+   "standard_name": "Chicken kebabs",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "ARNOTTS CHOC SCOTCH",
+   "size_text": "250GRAM",
+   "standard_name": "Choc Scotch Finger biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "FIX&GO ADJUST GEL",
+   "size_text": "1EACH",
+   "standard_name": "Super glue gel",
+   "brand": "Selleys",
+   "category": "stationery"
+  },
+  {
+   "receipt_name": "MR KIPLING CHOC SLC",
+   "size_text": "155GRAM",
+   "standard_name": "Chocolate cake slices",
+   "brand": "Mr Kipling",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "OBENTO RICE WINE",
+   "size_text": "250ML",
+   "standard_name": "Rice wine",
+   "brand": "Obento",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "COLES MILK FULL CRM",
+   "size_text": "500ML",
+   "standard_name": "Full cream milk",
+   "brand": "Coles",
+   "category": "milk"
+  },
+  {
+   "receipt_name": "MINI PUMPKIN PDC",
+   "size_text": "1EACH",
+   "standard_name": "Mini pumpkin",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "HAWAIIAN PIZZA SCROL",
+   "size_text": "2PACK",
+   "standard_name": "Pizza scrolls",
+   "brand": null,
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "COLES SPF 50+",
+   "size_text": "500ML",
+   "standard_name": "Sunscreen",
+   "brand": "Coles",
+   "category": "body"
+  },
+  {
+   "receipt_name": "ARNOTTS CHOC RIPPLE",
+   "size_text": "250GRAM",
+   "standard_name": "Choc Ripple biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "ARNOTTS BISCUITS SCO",
+   "size_text": "250GRAM",
+   "standard_name": "Scotch Finger biscuits",
+   "brand": "Arnott's",
+   "category": "biscuits"
+  },
+  {
+   "receipt_name": "COLES CHICK NUGGETS",
+   "size_text": "1KG",
+   "standard_name": "Chicken nuggets",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "COLES RECY KTCH BAGS",
+   "size_text": "25PACK",
+   "standard_name": "Kitchen bin bags",
+   "brand": "Coles",
+   "category": "paperwraps"
+  },
+  {
+   "receipt_name": "COLGATE TOTAL ADVANC",
+   "size_text": "200GRAM",
+   "standard_name": "Toothpaste",
+   "brand": "Colgate",
+   "category": "oral"
+  },
+  {
+   "receipt_name": "SPRING ONIONS",
+   "size_text": "1BUNCH",
+   "standard_name": "Spring onions",
+   "brand": null,
+   "category": "salad"
+  },
+  {
+   "receipt_name": "PACIFIC WEST FROZEN",
+   "size_text": "1KG",
+   "standard_name": "Asian banquet party food",
+   "brand": "Pacific West",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "CHICKEN LOVELY LEGS",
+   "size_text": "PERKG",
+   "standard_name": "Chicken drumsticks",
+   "brand": null,
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "SWEET GOLD POTATOES",
+   "size_text": "PERKG",
+   "standard_name": "Sweet potatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "LEMONS",
+   "size_text": "1EACH",
+   "standard_name": "Lemons",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "RYL GALA APPLES 1KG",
+   "size_text": "1KG",
+   "standard_name": "Royal Gala apples",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "R2E2 MANGOES",
+   "size_text": "1EACH",
+   "standard_name": "Mangoes",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "COLES FAST FLY SPRAY",
+   "size_text": "300GRAM",
+   "standard_name": "Fly spray",
+   "brand": "Coles",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "COLES FROZEN VEGETAB",
+   "size_text": "1KG",
+   "standard_name": "Frozen mixed vegetables",
+   "brand": "Coles",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "LEBANESE CUCUMBERS",
+   "size_text": "PERKG",
+   "standard_name": "Lebanese cucumbers",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "RASPBERRIES",
+   "size_text": "125GRAM",
+   "standard_name": "Raspberries",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "BLUEBERRIES",
+   "size_text": "170GRAM",
+   "standard_name": "Blueberries",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "WHITE PEACHES",
+   "size_text": "PERKG",
+   "standard_name": "White peaches",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "COLES SIMPLY MIX VEG",
+   "size_text": "1KG",
+   "standard_name": "Frozen mixed vegetables",
+   "brand": "Coles",
+   "category": "frozenveg"
+  },
+  {
+   "receipt_name": "COLES BUTTER BEANS",
+   "size_text": "420GRAM",
+   "standard_name": "Butter beans",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "CLS SIMP ROLLED OATS",
+   "size_text": "750GRAM",
+   "standard_name": "Rolled oats",
+   "brand": "Coles",
+   "category": "breakfast"
+  },
+  {
+   "receipt_name": "CONTINENTAL CUCUMBER",
+   "size_text": "1EACH",
+   "standard_name": "Continental cucumber",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "COLES SPRING ROLLS",
+   "size_text": "1KG",
+   "standard_name": "Spring rolls",
+   "brand": "Coles",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "CLS CHKN DRUMS LARGE",
+   "size_text": "PERKG",
+   "standard_name": "Chicken drumsticks",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "TAMAR GREEK YOGHURT",
+   "size_text": "1KG",
+   "standard_name": "Greek yoghurt",
+   "brand": "Tamar Valley",
+   "category": "yoghurt"
+  },
+  {
+   "receipt_name": "COLES MEDIUM GIFT TA",
+   "size_text": "1EACH",
+   "standard_name": "Gift tags",
+   "brand": "Coles",
+   "category": "party"
+  },
+  {
+   "receipt_name": "FERRERO COLLECTION",
+   "size_text": "172GRAM",
+   "standard_name": "Chocolates",
+   "brand": "Ferrero",
+   "category": "choc"
+  },
+  {
+   "receipt_name": "ASIAN STL PARTY MIX",
+   "size_text": "400GRAM",
+   "standard_name": "Asian party mix",
+   "brand": null,
+   "category": "nuts"
+  },
+  {
+   "receipt_name": "COLES LAMINGTON FING",
+   "size_text": "350GRAM",
+   "standard_name": "Lamington fingers",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "COLES BAKERY CROISSA",
+   "size_text": "189GRAM",
+   "standard_name": "Croissants",
+   "brand": "Coles",
+   "category": "sweetbakery"
+  },
+  {
+   "receipt_name": "CALYPSO MANGOES",
+   "size_text": "1EACH",
+   "standard_name": "Mangoes",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "PINK LADY APPLES 1K",
+   "size_text": "1KG",
+   "standard_name": "Pink Lady apples",
+   "brand": null,
+   "category": "fruit"
+  },
+  {
+   "receipt_name": "QUILTON 3 PLY TOILET",
+   "size_text": "2160SHEET",
+   "standard_name": "Toilet paper",
+   "brand": "Quilton",
+   "category": "toiletpaper"
+  },
+  {
+   "receipt_name": "COLES BEANS CANNELLI",
+   "size_text": "420GRAM",
+   "standard_name": "Cannellini beans",
+   "brand": "Coles",
+   "category": "canned"
+  },
+  {
+   "receipt_name": "CORNWELLS WHITE VINE",
+   "size_text": "750ML",
+   "standard_name": "White vinegar",
+   "brand": "Cornwell's",
+   "category": "sauces"
+  },
+  {
+   "receipt_name": "TRUSS TOMATOES",
+   "size_text": "PERKG",
+   "standard_name": "Tomatoes",
+   "brand": null,
+   "category": "veg"
+  },
+  {
+   "receipt_name": "HEALTHY CHOICE TRAY",
+   "size_text": "350GRAM",
+   "standard_name": "Frozen ready meal",
+   "brand": "Healthy Choice",
+   "category": "frozenmeals"
+  },
+  {
+   "receipt_name": "BREF PURPLE ACTIVE L",
+   "size_text": "50GRAM",
+   "standard_name": "Toilet rim block",
+   "brand": "Bref",
+   "category": "cleaning"
+  },
+  {
+   "receipt_name": "SUNNY QUEEN CAGEFREE",
+   "size_text": "800GRAM",
+   "standard_name": "Eggs",
+   "brand": "Sunny Queen",
+   "category": "eggs"
+  },
+  {
+   "receipt_name": "COLES BEEF SLIDERS",
+   "size_text": "500GRAM",
+   "standard_name": "Beef slider patties",
+   "brand": "Coles",
+   "category": "beeflamb"
+  },
+  {
+   "receipt_name": "CLS FR CHKN DRUMSTIC",
+   "size_text": "PERKG",
+   "standard_name": "Chicken drumsticks",
+   "brand": "Coles",
+   "category": "chicken"
+  },
+  {
+   "receipt_name": "CHOCOLATE COINS",
+   "size_text": "100GRAM",
+   "standard_name": "Chocolate coins",
+   "brand": null,
+   "category": "choc"
+  },
+  {
+   "receipt_name": "COLES BLUEBERRY PROB",
+   "size_text": "305ML",
+   "standard_name": "Blueberry probiotic drink",
+   "brand": "Coles",
+   "category": "healthdrinks"
+  },
+  {
+   "receipt_name": "COLES CHRSTMAS KOALA",
+   "size_text": "40GRAM",
+   "standard_name": "Christmas chocolate",
+   "brand": "Coles",
+   "category": "choc"
+  }
+ ]
+}

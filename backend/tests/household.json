@@ -1,0 +1,36 @@
+{
+  "members": [
+    {"display_name": "Alex", "full_name": "Alex Taylor"},
+    {"display_name": "Sam", "full_name": "Sam Taylor"}
+  ],
+  "accounts": [
+    {"member": "Alex", "number_last4": "1111", "bank": "CommBank", "account_type": "Smart Access"},
+    {"member": "Sam", "number_last4": "2222", "bank": "CommBank", "account_type": "Smart Access"}
+  ],
+  "builtin_categories": {
+    "savings_in": {"name": "Savings from overseas", "description": "Our own savings brought over. Never counted as income"}
+  },
+  "categories": [
+    {"name": "Moving in", "kind": "expense", "default_nature": "one_time", "tone": "gray", "description": "One-time cost of setting up the house"}
+  ],
+  "rules": [
+    {"keyword": "SALARY ACME", "direction": "any", "merchant": "Acme Pty Ltd", "category": "salary", "nature": "recurring", "frequency": "Weekly"},
+    {"keyword": "MORGAN LEE", "direction": "credit", "merchant": "Morgan Lee", "category": "savings_in", "nature": "savings"},
+    {"keyword": "MORGAN LEE", "direction": "debit", "merchant": "Morgan Lee", "category": "savings_out", "nature": "savings"},
+    {"keyword": "S TAYLOR", "direction": "any", "merchant": "Sam", "category": "transfer", "subcategory": "Home expense", "nature": "transfer"},
+    {"keyword": "ALEX TAYLOR", "direction": "any", "merchant": "Alex", "category": "transfer", "subcategory": "Home expense", "nature": "transfer"},
+    {"keyword": "NETBANK 555000", "direction": "debit", "merchant": "Rent account 555000", "category": "rent", "subcategory": "Fortnightly rent", "nature": "fixed", "frequency": "Fortnightly"},
+    {"keyword": "AMAZON", "direction": "debit", "date_to": "2026-08-31", "merchant": "Amazon", "category": "Moving in", "nature": "one_time", "frequency": "One-off"}
+  ],
+  "bills": [
+    {"name": "Rent", "kind": "rent", "merchant": "Rent account 555000", "member": "Alex", "cadence": "every_n_days", "amount": "900.00", "every_days": 14, "anchor_date": "2026-11-05"},
+    {"name": "Phone - Lebara", "kind": "bill", "merchant": "Lebara", "member": "Alex", "cadence": "monthly", "amount": "30.00", "day_of_month": 12}
+  ],
+  "income": [
+    {"name": "Salary - Acme Pty Ltd", "member": "Alex", "merchant": "Acme Pty Ltd", "amount": "1500.00", "cadence": "weekly", "weekday": 3}
+  ],
+  "settings": {"average_from": "2026-08-01", "projection_months": 3, "receipt_member": "Sam", "location": "Testville, New South Wales"},
+  "stores": [
+    {"retailer": "Coles", "store_number": "1234", "store_name_printed": "CS TESTVILLE SC", "store_name": "Coles Testville", "suburb": "Testville", "state": "NSW", "postcode": "2000"}
+  ]
+}

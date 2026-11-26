@@ -1,0 +1,29 @@
+[project]
+name = "metrogoose-api"
+version = "0.1.0"
+description = "MetroGoose household money API: bank statements, receipts, categories and planning."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "sqlalchemy>=2.0.36",
+    "psycopg[binary]>=3.2",
+    "alembic>=1.14",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "python-multipart>=0.0.17",
+    "pdfplumber>=0.11",
+    "anthropic>=0.75",
+    "argon2-cffi>=23.1",
+    "pyjwt>=2.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "httpx>=0.27"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

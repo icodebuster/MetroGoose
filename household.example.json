@@ -1,0 +1,57 @@
+{
+  "_about": "Optional. One household's own starting data, loaded by `make setup` or `make seed`. Copy this file to data/household.json, change it to suit, and delete what you do not need. Every part is optional, and everything here can also be entered or changed in the app. Rows that already exist are never changed.",
+
+  "members": [
+    {"display_name": "Alex", "full_name": "Alex Taylor"},
+    {"display_name": "Sam", "full_name": "Sam Taylor"}
+  ],
+
+  "accounts": [
+    {"member": "Alex", "number_last4": "1111", "bank": "CommBank", "account_type": "Smart Access"},
+    {"member": "Sam", "number_last4": "2222", "bank": "CommBank", "account_type": "Smart Access"}
+  ],
+
+  "builtin_categories": {
+    "savings_in": {"name": "Savings from overseas", "description": "Our own savings brought over. Never counted as income"},
+    "groceries": {"name": "Household", "description": "Supermarkets and food shops"}
+  },
+
+  "categories": [
+    {"name": "Moving in", "kind": "expense", "default_nature": "one_time", "tone": "gray", "description": "One-time cost of setting up the house"},
+    {"name": "Pets", "kind": "expense", "default_nature": "variable", "tone": "orange", "description": "Vet, food and insurance for the dog"}
+  ],
+
+  "rules": [
+    {"keyword": "SALARY ACME", "direction": "any", "merchant": "Acme Pty Ltd", "category": "salary", "nature": "recurring", "frequency": "Weekly"},
+    {"keyword": "MORGAN LEE", "direction": "credit", "merchant": "Morgan Lee", "category": "savings_in", "nature": "savings"},
+    {"keyword": "MORGAN LEE", "direction": "debit", "merchant": "Morgan Lee", "category": "savings_out", "nature": "savings"},
+    {"keyword": "S TAYLOR", "direction": "any", "merchant": "Sam", "category": "transfer", "nature": "transfer"},
+    {"keyword": "ALEX TAYLOR", "direction": "any", "merchant": "Alex", "category": "transfer", "nature": "transfer"},
+    {"keyword": "NETBANK 555000", "direction": "debit", "merchant": "Rent account 555000", "category": "rent", "subcategory": "Fortnightly rent", "nature": "fixed", "frequency": "Fortnightly"},
+    {"keyword": "PROPERTY CO", "keyword2": "BOND", "direction": "debit", "merchant": "Property Co", "category": "Moving in", "subcategory": "Bond", "nature": "one_time", "frequency": "One-off"},
+    {"keyword": "AMAZON", "direction": "debit", "date_to": "2026-06-30", "merchant": "Amazon", "category": "Moving in", "nature": "one_time", "frequency": "One-off"},
+    {"keyword": "VILLAGE BUTCHER", "direction": "debit", "merchant": "Village Butcher", "category": "groceries", "frequency": "Weekly"}
+  ],
+
+  "bills": [
+    {"name": "Rent", "kind": "rent", "merchant": "Rent account 555000", "member": "Alex", "cadence": "every_n_days", "amount": "900.00", "every_days": 14, "anchor_date": "2026-11-06", "note": "$900 every 14 days"},
+    {"name": "Phone - Telstra", "kind": "bill", "merchant": "Telstra", "member": "Alex", "cadence": "monthly", "amount": "45.00", "day_of_month": 15},
+    {"name": "Electricity", "kind": "bill", "merchant": "Alinta Energy", "member": "Alex", "cadence": "monthly", "amount": null, "day_of_month": 20, "note": "Average of the real bills"},
+    {"name": "Water", "kind": "bill", "merchant": "Property Co", "member": "Alex", "cadence": "quarterly", "amount": "95.00", "anchor_date": "2027-02-10"}
+  ],
+
+  "income": [
+    {"name": "Salary - Acme Pty Ltd", "member": "Alex", "merchant": "Acme Pty Ltd", "amount": "1500.00", "cadence": "weekly", "weekday": 3}
+  ],
+
+  "settings": {
+    "average_from": "2026-07-01",
+    "projection_months": 3,
+    "receipt_member": "Sam",
+    "location": "Newcastle, New South Wales"
+  },
+
+  "stores": [
+    {"retailer": "Coles", "store_number": "1234", "store_name_printed": "CS EXAMPLE SC", "store_name": "Coles Example Shopping Centre", "suburb": "Example", "state": "NSW", "postcode": "2300"}
+  ]
+}

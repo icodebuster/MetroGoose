@@ -1,0 +1,25 @@
+# secrets and local settings
+.env
+.env.*
+!.env.example
+
+# personal financial data: never in git
+/data/
+/data-raw/
+*.pdf
+*.dump
+*.sql.gz
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# node
+node_modules/
+dist/
+
+# os / editor
+.DS_Store

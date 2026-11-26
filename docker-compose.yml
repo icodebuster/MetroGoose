@@ -1,0 +1,51 @@
+# MetroGoose local stack. `docker compose up -d db` starts only the database (the usual dev setup);
+# `docker compose --profile app up -d --build` also runs the API and the web app in containers.
+name: metrogoose
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-metrogoose}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-metrogoose}
+      TZ: ${TIMEZONE:-Australia/Sydney}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-metrogoose} -d ${POSTGRES_DB:-metrogoose}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    profiles: ["app"]
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-metrogoose}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-metrogoose}
+      DATA_DIR: /data
+      CORS_ORIGINS: http://localhost:8080
+    volumes:
+      - ./data:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  web:
+    profiles: ["app"]
+    build: ./frontend
+    environment:
+      API_UPSTREAM: http://api:8000
+    depends_on:
+      - api
+    ports:
+      - "127.0.0.1:8080:80"
+
+volumes:
+  pgdata:
